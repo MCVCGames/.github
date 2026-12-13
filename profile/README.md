@@ -2,7 +2,7 @@
 
 <p align="center">An independent studio in Türkiye making games and the tools around them.<br>
 <a href="https://mcvcgames.com">mcvcgames.com</a> · <a href="https://mcvcgames.com/license/">Licence</a> · <a href="mailto:mcvcgamesdev@gmail.com">mcvcgamesdev@gmail.com</a><br>
-<a href="https://www.youtube.com/@MCVCGames">YouTube</a> · <a href="https://x.com/MCVCGames">X</a> · <a href="https://www.instagram.com/mcvcgames/">Instagram</a> · <a href="https://kick.com/mcvckaharamamm">Kick</a> · <a href="https://www.twitch.tv/mcvckaharamamm">Twitch</a></p>
+<a href="https://www.youtube.com/@MCVCGames">YouTube</a> · <a href="https://x.com/MCVCGames">X</a> · <a href="https://www.instagram.com/mcvcgames/">Instagram</a> · <a href="https://discord.gg/7mhvsmBcZa">Discord</a> · <a href="https://kick.com/mcvckaharamamm">Kick</a> · <a href="https://www.twitch.tv/mcvckaharamamm">Twitch</a></p>
 
 ### Games
 
